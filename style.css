@@ -1,0 +1,486 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Poppins',sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+
+.navbar-links{
+    display: flex;
+    column-gap: 20px;
+
+}
+
+.navbar-links a{
+    text-decoration: none;
+    color: #1D232C;
+    
+}
+
+.navbar-links a:hover{
+    text-decoration: underline;
+    color: #1D232C;
+}
+
+.navbar-menu-toggle{
+    display: none;
+}
+
+/*side navbar*/
+.side-navbar{
+    background-color: #1D232C;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    color: white;
+    display: none;
+}
+
+.side-navbar-link{
+    margin-top: 30px;
+}
+
+.side-navbar-links a{
+    text-decoration: none;
+    color:white;
+}
+
+.side-navbar-links a:hover{
+    text-decoration: underline;
+}
+
+/*Header*/
+.header{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.header-button{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    background-color: #1D232C;
+    color: white;
+    cursor: pointer;
+}
+/*Service*/
+.service{
+    padding: 20px;
+}
+.service-container-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service-container-2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+}
+.service-container-2 div{
+    background-color: #F2F4F7;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.new-arrival{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.new-arrival-container{
+    position: relative;
+    flex-basis: 20%;
+}
+.new-arrival button{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-top: 10px;
+    color: #1D232C;
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    border-radius: 10px;
+    border: none;
+}
+.new-arrival button:hover{
+    color: #d4ac0d;
+    cursor: pointer;
+}
+
+/*News*/
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.news input{
+    padding: 11px;
+    width: 80vw;
+    margin-bottom: 10px;
+    border: solid black 3px;
+}
+.news button{
+    margin-top: 10px;
+    color: #F2F4F7;
+    background-color: #1D232C;
+    border-radius: 10px;
+    padding: 10px;
+}
+.news button:hover{
+    color: #f1c40f;
+    cursor: pointer;
+}
+
+/*Footer*/
+.footer{
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #1D232C;
+    color: #ffffff;
+    
+}
+
+/*Product section */
+.product-section{
+    margin-top: 30px;
+}
+
+.product-search{
+    width: 80%;
+    border: solid black 2px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+}
+
+.product-search input{
+    border: none;
+    background-color: transparent;
+    width: 100%;
+}
+
+.product-search input:focus{
+    outline: none;
+}
+
+.products{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.products-box{
+    text-align: center;
+    flex-basis: 20%;
+}
+
+.product-box img{
+    border-radius: 10px;
+}
+.products-box img:hover{
+    cursor: pointer;
+}
+
+/* .contact{
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: url(bg.jpg);
+    background-size: cover;
+} */
+
+/* .contact .content{
+    max-width: 800px;
+    text-align: center;
+} */
+
+/* .contact .content h2{
+    font-size: 36px;
+    font-weight: 500;
+    color: black;
+} */
+
+/* .contact .content p{
+   
+    font-weight: 50;
+    border: black;
+    color: black;
+} */
+
+/* .container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+} */
+
+/* .container .xxxx{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+} */
+
+/* .container .xxxx .box{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+} */
+
+/* .container .xxxx .box .icon{
+    min-width: 60px;
+    height: 60px;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 22px;
+} */
+
+/* .container .xxxx .box .text{
+    display: flex;
+    margin-left: 20px;
+    font-size: 16px;
+    color: black;
+    flex-direction: column;
+    font-weight: 300;
+} */
+/* .container .xxx .box .text h3{
+    font-weight: 500;
+    color: #00bcd4;
+} */
+
+/* .contactForm{
+    width: 40%;
+    padding: 40px;
+    background: black;
+    color: wheat;
+
+} */
+
+/* .contactForm h2{
+    font-size: 30px;
+    color: wheat;
+    font-weight: 500px;
+}
+.contactForm .inputBox{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+} */
+
+
+/* .contactForm .inputBox span{
+    position: absolute;
+    left: 0;
+    padding: 5px;
+    font-size: 16px;
+    margin: 10px;
+    pointer-events: none;
+    transition: 0.5%;
+    color: wheat;
+} */
+/*Media Query*/
+
+/*contact form*/
+/* Contact Section */
+.contact {
+  padding: 70px 10%;
+  background: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.contact .content {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact .content h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+}
+
+.contact .content p {
+  color: #666;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+/* Container layout */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* Left Side Info */
+.contactInfo {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contactInfo .box {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.contactInfo .icon {
+  min-width: 50px;
+  height: 50px;
+  background: #f1c40f;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.contactInfo .text {
+  margin-left: 20px;
+  color: #333;
+}
+
+.contactInfo .text h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+.contactInfo .text p {
+  font-size: 15px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Right Side Form */
+.contactForm {
+  flex: 1;
+  min-width: 350px;
+  background: #000;
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.contactForm h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #f1c40f;
+  font-size: 24px;
+}
+
+.contactForm .inputBox {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.contactForm .inputBox input,
+.contactForm .inputBox textarea {
+  width: 100%;
+  padding: 12px 10px;
+  border: none;
+  outline: none;
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 14px;
+  resize: none;
+}
+
+.contactForm .inputBox label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #aaa;
+  pointer-events: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.contactForm .inputBox input:focus ~ label,
+.contactForm .inputBox textarea:focus ~ label,
+.contactForm .inputBox input:valid ~ label,
+.contactForm .inputBox textarea:valid ~ label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #f1c40f;
+  background: #000;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+.contactForm input[type="submit"] {
+  background: #f1c40f;
+  color: #000;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.contactForm input[type="submit"]:hover {
+  background: #d4ac0d;
+}
+
+
+@media screen  and (max-width:700px){
+    .navbar-menu-toggle{
+        display: block;
+}
+    .navbar-links{
+        display: none;
+    }
+    .header-image{
+        display: none;
+    }
+    .service-container-1{
+        display: none;
+    }
+    .service-container-2{
+        flex-direction: column;
+    }
+}
